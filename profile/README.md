@@ -2,6 +2,8 @@
 
 # ✧ W Y N L U M I ✧
 
+<img src="https://github.com/wynlumi/.github/blob/main/profile/wynlumi-avatar.jpg?raw=true" alt="Wynlumi original island emblem" width="240" />
+
 ### A tiny world with a life of its own.
 
 **A cozy, living paper island — currently in development.**
